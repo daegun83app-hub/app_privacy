@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로또 번호 생성기</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 로또 번호 생성기</h1>
+            <p>행운의 번호를 생성해보세요!</p>
+        </header>
+
+        <main>
+            <div class="lotto-section">
+                <div class="controls">
+                    <label for="numSets">생성할 세트 수:</label>
+                    <input type="number" id="numSets" min="1" max="10" value="1">
+                    <button id="generateBtn">번호 생성</button>
+                </div>
+                
+                <div id="results" class="results"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 로또 번호 생성기. 모든 권리 보유.</p>
+            <a href="lotto-generator-privacy.html" class="privacy-link">개인정보 처리방침</a>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
